@@ -1,0 +1,40 @@
+
+baseline
+         230330 function calls (230321 primitive calls) in 0.540 seconds
+
+   Ordered by: cumulative time
+   List reduced from 115 to 10 due to restriction <10>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.540    0.540 bootstrap.py:16(compute)
+        1    0.000    0.000    0.538    0.538 parallel.py:1995(__call__)
+        6    0.000    0.000    0.538    0.090 parallel.py:1914(_get_sequential_output)
+        4    0.230    0.058    0.538    0.134 bootstrap.py:10(worker)
+    20000    0.028    0.000    0.164    0.000 fromnumeric.py:3325(prod)
+    20000    0.058    0.000    0.136    0.000 fromnumeric.py:66(_wrapreduction)
+    10001    0.011    0.000    0.136    0.000 {method 'mean' of 'numpy.ndarray' objects}
+    10001    0.045    0.000    0.125    0.000 _methods.py:115(_mean)
+    30005    0.077    0.000    0.077    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+    10001    0.033    0.000    0.037    0.000 _methods.py:73(_count_reduce_items)
+
+
+
+serial
+         406 function calls (405 primitive calls) in 0.160 seconds
+
+   Ordered by: cumulative time
+   List reduced from 113 to 10 due to restriction <10>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.160    0.160 bootstrap.py:16(compute)
+        1    0.000    0.000    0.158    0.158 parallel.py:1995(__call__)
+        6    0.000    0.000    0.158    0.026 parallel.py:1914(_get_sequential_output)
+        4    0.136    0.034    0.157    0.039 bootstrap.py:10(worker)
+        5    0.000    0.000    0.020    0.004 {method 'mean' of 'numpy.ndarray' objects}
+        5    0.000    0.000    0.020    0.004 _methods.py:115(_mean)
+       17    0.020    0.001    0.020    0.001 {method 'reduce' of 'numpy.ufunc' objects}
+        1    0.000    0.000    0.002    0.002 _function_base_impl.py:4065(percentile)
+        1    0.000    0.000    0.001    0.001 _function_base_impl.py:4513(_quantile_unchecked)
+        1    0.000    0.000    0.001    0.001 _function_base_impl.py:3828(_ureduce)
+
+

@@ -1,0 +1,18 @@
+         1150318 function calls (1150317 primitive calls) in 2.531 seconds
+
+   Ordered by: cumulative time
+   List reduced from 113 to 10 due to restriction <10>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    2.531    2.531 bootstrap.py:13(compute)
+        1    0.000    0.000    2.529    2.529 parallel.py:1995(__call__)
+        6    0.000    0.000    2.529    0.422 parallel.py:1914(_get_sequential_output)
+        4    1.078    0.270    2.529    0.632 bootstrap.py:7(worker)
+   100000    0.134    0.000    0.778    0.000 fromnumeric.py:3325(prod)
+   100000    0.285    0.000    0.644    0.000 fromnumeric.py:66(_wrapreduction)
+    50001    0.053    0.000    0.635    0.000 {method 'mean' of 'numpy.ndarray' objects}
+    50001    0.211    0.000    0.582    0.000 _methods.py:115(_mean)
+   150005    0.345    0.000    0.345    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+    50001    0.155    0.000    0.172    0.000 _methods.py:73(_count_reduce_items)
+
+

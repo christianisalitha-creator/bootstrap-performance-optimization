@@ -1,0 +1,5 @@
+Python: 3.14.7
+Platform: Windows-11-10.0.26200-SP0
+NumPy: 2.5.5
+Joblib: 1.6.0
+Available CPUs: 8
