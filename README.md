@@ -1,0 +1,4 @@
+# Bootstrap Statistics
+Windows PowerShell: `py -m venv .venv`, then `.\.venv\Scripts\Activate.ps1`, then `python -m pip install -r requirements.txt`, then `python main.py`.
+If an existing virtual environment is active, skip creation and activation.
+Edit experiments/config.json to configure the two experiments. Fixed batches and SeedSequence ensure identical random streams across methods within each configuration. Benchmark uses warm-up, alternating order, and median of 10 runs without profiling. Results are written to results/EXP_01 and results/EXP_02; reruns overwrite previous outputs. Parallel speedup is relative to serial vectorization; efficiency divides speedup by requested workers. Runtime depends on hardware; parallel may be slower. Profiling measures baseline only. Large configurations can require substantial RAM. Dependencies are not pinned; environment.txt records versions.
